@@ -1,4 +1,4 @@
-# SkillCraft — Gamified Learning Management System
+ # SkillCraft — Gamified Learning Management System
 
 **Tagline:** *Your learning adventure awaits!*
 
